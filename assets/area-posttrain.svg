@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="01 · POST-TRAINING: Train. Large-scale post-training infrastructure: RL, on-policy distillation, world models, and distributed training orchestration.">
+<style>
+.l{font:600 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#1f7a8c;letter-spacing:2px}
+.n{font:700 62px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#0b1220;letter-spacing:-2.4px}
+.b{font:400 19px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#4b5563}
+.s{font:500 12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#94a3b8;letter-spacing:1.4px}
+.ar{font:400 20px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#94a3b8;opacity:.75}
+</style>
+<rect x="1" y="1" width="598" height="298" rx="18" fill="#ffffff" stroke="#e5e7eb"/>
+<rect x="40" y="38" width="22" height="3" rx="1.5" fill="#1f7a8c"/>
+<text class="l" x="72" y="45">01 · POST-TRAINING</text>
+<text class="ar" x="562" y="48" text-anchor="end">↗</text>
+<text class="n" x="38" y="128">Train</text>
+<text class="b" x="40" y="176">Large-scale post-training infrastructure:</text><text class="b" x="40" y="203">RL, on-policy distillation, world models,</text><text class="b" x="40" y="230">and distributed training orchestration.</text>
+<text class="s" x="40" y="270">XPENG ROBOTICS · AREAL CONTRIBUTOR</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 232" width="1200" height="232" role="img" aria-label="Path: 2019–23 University of Alberta, B.Sc. Computer Science; 2024–25 University of Toronto, M.Eng. ECE; 2024–25 Ant Group, OceanBase Kernel; 2026 XPENG Robotics, Post-Training Infra">
+<style>
+.yr{font:600 13.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#6e7681;letter-spacing:1.6px}
+.now{font:700 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#64c4d4;letter-spacing:2px}
+.org{font:700 18.5px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e6edf3;letter-spacing:-.3px}
+.role{font:400 14.5px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#9da7b3}
+.track{stroke:#30363d;stroke-width:2}
+.draw{stroke:#64c4d4;stroke-width:2;stroke-dasharray:870;stroke-dashoffset:870;animation:draw 1.4s cubic-bezier(.6,0,.2,1) .15s forwards}
+.node{opacity:0;animation:in .5s ease-out forwards}
+.pulse{fill:none;stroke:#64c4d4;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%{transform:scale(.8);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+@media (prefers-reduced-motion:reduce){.draw{animation:none;stroke-dashoffset:0}.node{animation:none;opacity:1}.pulse{animation:none;opacity:0}}
+</style>
+<rect x="1" y="1" width="1198" height="230" rx="18" fill="#0d1117" stroke="#30363d"/>
+<line class="track" x1="165" y1="106" x2="1035" y2="106"/>
+<line class="draw" x1="165" y1="106" x2="1035" y2="106"/>
+<g class="node" style="animation-delay:0.20s">
+<text class="yr" x="165" y="80" text-anchor="middle">2019–23</text><circle cx="165" cy="106" r="6" fill="#0d1117" stroke="#64c4d4" stroke-width="2.5"/>
+<text class="org" x="165" y="150" text-anchor="middle">University of Alberta</text>
+<text class="role" x="165" y="174" text-anchor="middle">B.Sc. Computer Science</text></g><g class="node" style="animation-delay:0.42s">
+<text class="yr" x="455" y="80" text-anchor="middle">2024–25</text><circle cx="455" cy="106" r="6" fill="#0d1117" stroke="#64c4d4" stroke-width="2.5"/>
+<text class="org" x="455" y="150" text-anchor="middle">University of Toronto</text>
+<text class="role" x="455" y="174" text-anchor="middle">M.Eng. ECE</text></g><g class="node" style="animation-delay:0.64s">
+<text class="yr" x="745" y="80" text-anchor="middle">2024–25</text><circle cx="745" cy="106" r="6" fill="#0d1117" stroke="#64c4d4" stroke-width="2.5"/>
+<text class="org" x="745" y="150" text-anchor="middle">Ant Group</text>
+<text class="role" x="745" y="174" text-anchor="middle">OceanBase Kernel</text></g><g class="node" style="animation-delay:0.86s">
+<text class="yr" x="1035" y="80" text-anchor="middle">2026</text><text class="now" x="1035" y="56" text-anchor="middle">NOW</text><circle class="pulse" cx="1035" cy="106" r="9" style="animation-delay:1.41s"/><circle cx="1035" cy="106" r="7" fill="#64c4d4"/>
+<text class="org" x="1035" y="150" text-anchor="middle">XPENG Robotics</text>
+<text class="role" x="1035" y="174" text-anchor="middle">Post-Training Infra</text></g>
+</svg>

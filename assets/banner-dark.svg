@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Ke Li, AI Infrastructure and Post-Training Engineer. Building scalable post-training and AI systems: RL, distillation, world models, distributed training, and inference serving.">
+<style>
+.name{font:700 72px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:-2.4px}
+.sub{font:400 19.5px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#9da7b3}
+.eyebrow{font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#64c4d4;letter-spacing:2.1px}
+.mono{font:500 12.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#6e7681;letter-spacing:1.4px}
+.pill-t{font:600 11.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#64c4d4;letter-spacing:1.5px}
+.mod-t{font:700 10.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#64c4d4;letter-spacing:1.4px}
+.mod-s{font:500 9.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#6e7681;letter-spacing:.6px}
+.chip-t{font:700 10.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3;letter-spacing:1.4px}
+.chip-g{font:600 10px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#34d399;letter-spacing:1.1px}
+.chip-i{font:600 10px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8aa4e8;letter-spacing:1.3px}
+.chip-m{font:500 10px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#6e7681;letter-spacing:1.3px}
+.chip-acc{font:600 10px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#64c4d4;letter-spacing:1.2px}
+@media (prefers-reduced-motion:reduce){
+  .curve{stroke-dashoffset:0!important}
+  .mot,.ticker-other{opacity:0!important}
+  .ticker-first{opacity:1!important}
+}
+</style>
+<defs>
+<pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".95" fill="#19232c"/></pattern>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".43" stop-color="#0d1117" stop-opacity=".95"/><stop offset=".62" stop-color="#0d1117" stop-opacity="0"/></linearGradient>
+<linearGradient id="hair" x1="0" x2="1"><stop offset="0" stop-color="#64c4d4" stop-opacity="0"/><stop offset=".5" stop-color="#64c4d4" stop-opacity=".85"/><stop offset="1" stop-color="#64c4d4" stop-opacity="0"/></linearGradient>
+<linearGradient id="sheen" gradientUnits="userSpaceOnUse" x1="-220" y1="0" x2="-10" y2="0">
+  <stop offset="0" stop-color="#e6edf3"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#e6edf3"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="0 0;500 0;500 0" keyTimes="0;.28;1" dur="7s" begin="1.8s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="cg_fwd" gradientUnits="userSpaceOnUse" x1="726" x2="964"><stop offset="0" stop-color="#64c4d4"/><stop offset="1" stop-color="#9ee0eb"/></linearGradient>
+<linearGradient id="cg_ret" gradientUnits="userSpaceOnUse" x1="964" x2="726"><stop offset="0" stop-color="#8aa4e8"/><stop offset="1" stop-color="#64c4d4"/></linearGradient>
+<linearGradient id="rew_fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#64c4d4" stop-opacity=".18"/><stop offset="1" stop-color="#64c4d4" stop-opacity="0"/></linearGradient>
+<radialGradient id="a1"><stop offset="0" stop-color="#103542"/><stop offset="1" stop-color="#103542" stop-opacity="0"/></radialGradient>
+<radialGradient id="a2"><stop offset="0" stop-color="#182447"/><stop offset="1" stop-color="#182447" stop-opacity="0"/></radialGradient>
+<filter id="blur" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="2.5"/></filter>
+<clipPath id="card"><rect x="1" y="1" width="1198" height="298" rx="20"/></clipPath>
+</defs>
+
+<rect x="1" y="1" width="1198" height="298" rx="20" fill="#0d1117"/>
+<g clip-path="url(#card)">
+  <g opacity=".62">
+    <ellipse cx="760" cy="95" rx="250" ry="145" fill="url(#a1)">
+      <animate attributeName="cx" values="740;840;740" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="90;135;90" dur="13s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="1040" cy="220" rx="230" ry="135" fill="url(#a2)">
+      <animate attributeName="cx" values="1060;960;1060" dur="18s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <rect width="1200" height="300" fill="url(#fade)"/>
+  <rect x="220" y="0" width="760" height="1.5" fill="url(#hair)"/>
+</g>
+<rect x="1" y="1" width="1198" height="298" rx="20" fill="none" stroke="#30363d"/>
+
+<!-- Left identity & broad thesis -->
+<g>
+  <circle cx="64" cy="58" r="4" fill="#34d399"/>
+  <circle class="mot" cx="64" cy="58" r="4" fill="none" stroke="#34d399" stroke-width="1.5">
+    <animate attributeName="r" values="4;11" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".8;0" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text class="eyebrow" x="80" y="63">AI INFRA · POST-TRAINING</text>
+  <text class="name" x="56" y="140" fill="url(#sheen)">Ke Li</text>
+  <text class="sub" x="60" y="182">Building scalable post-training &amp; AI systems:</text>
+  <text class="sub" x="60" y="210">from GPU kernels to distributed training &amp; serving.</text>
+  <rect x="60" y="234" width="136" height="24" rx="6" fill="#122c36" stroke="#23313d" stroke-width="1"/>
+  <text class="pill-t" x="128" y="250" text-anchor="middle">XPENG ROBOTICS</text>
+  <text class="mono ticker-first" x="210" y="250" opacity="1">RL · DISTILLATION · WORLD MODELS<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0.000;0.293;0.333;0.960;1.000" dur="11.4s" repeatCount="indefinite"/></text><text class="mono ticker-other" x="210" y="250" opacity="0">DISTRIBUTED TRAINING &amp; SERVING INFRA<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.000;0.333;0.363;0.627;0.667;1.000" dur="11.4s" repeatCount="indefinite"/></text><text class="mono ticker-other" x="210" y="250" opacity="0">C++ · CUDA · RUST · PYTHON · HONG KONG<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.000;0.667;0.697;0.960;1.000;1.000" dur="11.4s" repeatCount="indefinite"/></text>
+</g>
+
+<!-- Right upper: Full-stack Training & Serving Systems Fabric -->
+<g>
+  <g fill="none" stroke="#263945" stroke-width="1.5"><path d="M726,74 L778,74"/><path d="M912,74 L962,74"/><path d="M964,124 L908,124" stroke-dasharray="4 3"/><path d="M782,124 L728,124" stroke-dasharray="4 3"/></g><path d="M770,70 L776,74 L770,78" fill="none" stroke="#64c4d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M956,70 L962,74 L956,78" fill="none" stroke="#64c4d4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M916,120 L910,124 L916,128" fill="none" stroke="#8aa4e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M734,120 L728,124 L734,128" fill="none" stroke="#8aa4e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path class="mot" d="M726,74 L964,74" fill="none" stroke="url(#cg_fwd)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="34 280" stroke-dashoffset="34" opacity=".95"><animate attributeName="stroke-dashoffset" values="34;-242;-242" keyTimes="0;.72;1" dur="3.8s" begin="0.0s" repeatCount="indefinite"/></path><circle class="mot" r="2.6" fill="#ffffff" opacity="0"><animateMotion path="M726,74 L964,74" keyPoints="0;1;1" keyTimes="0;.72;1" calcMode="linear" dur="3.8s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.06;.68;.76;1" dur="3.8s" begin="0.0s" repeatCount="indefinite"/></circle><path class="mot" d="M726,74 L964,74" fill="none" stroke="url(#cg_fwd)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="34 280" stroke-dashoffset="34" opacity=".95"><animate attributeName="stroke-dashoffset" values="34;-242;-242" keyTimes="0;.72;1" dur="3.8s" begin="1.9s" repeatCount="indefinite"/></path><circle class="mot" r="2.6" fill="#ffffff" opacity="0"><animateMotion path="M726,74 L964,74" keyPoints="0;1;1" keyTimes="0;.72;1" calcMode="linear" dur="3.8s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.06;.68;.76;1" dur="3.8s" begin="1.9s" repeatCount="indefinite"/></circle><path class="mot" d="M964,124 L726,124" fill="none" stroke="url(#cg_ret)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="34 280" stroke-dashoffset="34" opacity=".9"><animate attributeName="stroke-dashoffset" values="34;-242;-242" keyTimes="0;.72;1" dur="3.8s" begin="0.95s" repeatCount="indefinite"/></path><circle class="mot" r="2.5" fill="#ffffff" opacity="0"><animateMotion path="M964,124 L726,124" keyPoints="0;1;1" keyTimes="0;.72;1" calcMode="linear" dur="3.8s" begin="0.95s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.06;.68;.76;1" dur="3.8s" begin="0.95s" repeatCount="indefinite"/></circle><path class="mot" d="M964,124 L726,124" fill="none" stroke="url(#cg_ret)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="34 280" stroke-dashoffset="34" opacity=".9"><animate attributeName="stroke-dashoffset" values="34;-242;-242" keyTimes="0;.72;1" dur="3.8s" begin="2.85s" repeatCount="indefinite"/></path><circle class="mot" r="2.5" fill="#ffffff" opacity="0"><animateMotion path="M964,124 L726,124" keyPoints="0;1;1" keyTimes="0;.72;1" calcMode="linear" dur="3.8s" begin="2.85s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.06;.68;.76;1" dur="3.8s" begin="2.85s" repeatCount="indefinite"/></circle>
+
+  <!-- INFERENCE module -->
+  <rect x="572" y="50" width="154" height="94" rx="12" fill="#101720" stroke="#23313d" stroke-width="1"/>
+  <text class="mod-t" x="586" y="70">INFERENCE</text>
+  <text class="mod-s" x="712" y="70" text-anchor="end">SERVE</text>
+  <rect x="588" y="82" width="122" height="6" rx="3" fill="#18242e"/><rect class="tok" x="588" y="82" width="118" height="6" rx="3" fill="#64c4d4" opacity=".85"><animate attributeName="width" values="50;118;118;50" keyTimes="0;.55;.82;1" dur="2.8s" begin="0.00s" calcMode="spline" keySplines="0.2 0.7 0.3 1;0 0 1 1;0.4 0 0.2 1" repeatCount="indefinite"/></rect><rect x="588" y="95" width="122" height="6" rx="3" fill="#18242e"/><rect class="tok" x="588" y="95" width="96" height="6" rx="3" fill="#9ee0eb" opacity=".85"><animate attributeName="width" values="40;96;96;40" keyTimes="0;.55;.82;1" dur="3.2s" begin="0.70s" calcMode="spline" keySplines="0.2 0.7 0.3 1;0 0 1 1;0.4 0 0.2 1" repeatCount="indefinite"/></rect><rect x="588" y="108" width="122" height="6" rx="3" fill="#18242e"/><rect class="tok" x="588" y="108" width="124" height="6" rx="3" fill="#64c4d4" opacity=".85"><animate attributeName="width" values="52;124;124;52" keyTimes="0;.55;.82;1" dur="2.5s" begin="1.30s" calcMode="spline" keySplines="0.2 0.7 0.3 1;0 0 1 1;0.4 0 0.2 1" repeatCount="indefinite"/></rect><rect x="588" y="121" width="122" height="6" rx="3" fill="#18242e"/><rect class="tok" x="588" y="121" width="86" height="6" rx="3" fill="#9ee0eb" opacity=".85"><animate attributeName="width" values="36;86;86;36" keyTimes="0;.55;.82;1" dur="3.0s" begin="0.35s" calcMode="spline" keySplines="0.2 0.7 0.3 1;0 0 1 1;0.4 0 0.2 1" repeatCount="indefinite"/></rect>
+
+  <!-- SIGNALS gate chip -->
+  <rect x="780" y="54" width="130" height="40" rx="10" fill="#101720" stroke="#23313d" stroke-width="1"/>
+  <circle cx="795" cy="74" r="3.2" fill="#34d399"/>
+  <circle class="mot" cx="795" cy="74" r="3.2" fill="none" stroke="#34d399" stroke-width="1.4">
+    <animate attributeName="r" values="3.2;8.5" dur="1.9s" begin="0.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".85;0" dur="1.9s" begin="0.6s" repeatCount="indefinite"/>
+  </circle>
+  <text class="chip-t" x="806" y="71">SIGNALS</text>
+  <text class="chip-g" x="806" y="85">RL · KD · WM</text>
+
+  <!-- WEIGHT SYNC chip -->
+  <rect x="784" y="109" width="122" height="30" rx="8" fill="#17233d" stroke="#23313d" stroke-width="1"/>
+  <text class="chip-i" x="845" y="128" text-anchor="middle">WEIGHT SYNC ↺</text>
+
+  <!-- TRAINING distributed module -->
+  <rect x="964" y="50" width="164" height="94" rx="12" fill="#101720" stroke="#23313d" stroke-width="1"/>
+  <text class="mod-t" x="978" y="70">TRAINING</text>
+  <text class="mod-s" x="1114" y="70" text-anchor="end">TP·PP·CP</text>
+  <rect x="980" y="82" width="28" height="18" rx="3.5" fill="#16232e" stroke="#23313d" stroke-width="1"/><rect class="rank" x="981" y="83" width="26" height="16" rx="2.8" fill="#64c4d4" opacity=".22"><animate attributeName="opacity" values=".12;.62;.18;.12" keyTimes="0;.30;.65;1" dur="2.6s" begin="0.00s" repeatCount="indefinite"/></rect><rect x="1014" y="82" width="28" height="18" rx="3.5" fill="#16232e" stroke="#23313d" stroke-width="1"/><rect class="rank" x="1015" y="83" width="26" height="16" rx="2.8" fill="#64c4d4" opacity=".22"><animate attributeName="opacity" values=".12;.62;.18;.12" keyTimes="0;.30;.65;1" dur="2.6s" begin="0.35s" repeatCount="indefinite"/></rect><rect x="1048" y="82" width="28" height="18" rx="3.5" fill="#16232e" stroke="#23313d" stroke-width="1"/><rect class="rank" x="1049" y="83" width="26" height="16" rx="2.8" fill="#64c4d4" opacity=".22"><animate attributeName="opacity" values=".12;.62;.18;.12" keyTimes="0;.30;.65;1" dur="2.6s" begin="0.70s" repeatCount="indefinite"/></rect><rect x="1082" y="82" width="28" height="18" rx="3.5" fill="#16232e" stroke="#23313d" stroke-width="1"/><rect class="rank" x="1083" y="83" width="26" height="16" rx="2.8" fill="#64c4d4" opacity=".22"><animate attributeName="opacity" values=".12;.62;.18;.12" keyTimes="0;.30;.65;1" dur="2.6s" begin="1.05s" repeatCount="indefinite"/></rect><rect x="980" y="106" width="28" height="18" rx="3.5" fill="#16232e" stroke="#23313d" stroke-width="1"/><rect class="rank" x="981" y="107" width="26" height="16" rx="2.8" fill="#64c4d4" opacity=".22"><animate attributeName="opacity" values=".12;.62;.18;.12" keyTimes="0;.30;.65;1" dur="2.6s" begin="0.20s" repeatCount="indefinite"/></rect><rect x="1014" y="106" width="28" height="18" rx="3.5" fill="#16232e" stroke="#23313d" stroke-width="1"/><rect class="rank" x="1015" y="107" width="26" height="16" rx="2.8" fill="#64c4d4" opacity=".22"><animate attributeName="opacity" values=".12;.62;.18;.12" keyTimes="0;.30;.65;1" dur="2.6s" begin="0.55s" repeatCount="indefinite"/></rect><rect x="1048" y="106" width="28" height="18" rx="3.5" fill="#16232e" stroke="#23313d" stroke-width="1"/><rect class="rank" x="1049" y="107" width="26" height="16" rx="2.8" fill="#64c4d4" opacity=".22"><animate attributeName="opacity" values=".12;.62;.18;.12" keyTimes="0;.30;.65;1" dur="2.6s" begin="0.90s" repeatCount="indefinite"/></rect><rect x="1082" y="106" width="28" height="18" rx="3.5" fill="#16232e" stroke="#23313d" stroke-width="1"/><rect class="rank" x="1083" y="107" width="26" height="16" rx="2.8" fill="#64c4d4" opacity=".22"><animate attributeName="opacity" values=".12;.62;.18;.12" keyTimes="0;.30;.65;1" dur="2.6s" begin="1.25s" repeatCount="indefinite"/></rect>
+</g>
+
+<!-- Right lower: Systems Telemetry -->
+<g>
+<rect x="572" y="168" width="556" height="90" rx="12" fill="#101720" stroke="#23313d" stroke-width="1"/>
+<text class="chip-m" x="590" y="188">SYSTEMS TELEMETRY</text>
+<circle cx="932" cy="184" r="3" fill="#64c4d4"/>
+<text class="chip-acc" x="941" y="188">THROUGHPUT</text>
+<line x1="1028" y1="184" x2="1042" y2="184" stroke="#8aa4e8" stroke-width="1.5" stroke-dasharray="3 2.5"/>
+<text class="chip-m" x="1048" y="188">MEM BOUND</text>
+<line x1="590" y1="214" x2="1108" y2="214" stroke="#263945" stroke-width=".75" opacity=".55"/>
+<line x1="590" y1="246" x2="1108" y2="246" stroke="#263945" stroke-width=".75" opacity=".75"/>
+<path d="M590,241 C594.7,240.7 608.7,239.7 618,239 C627.3,238.3 636.7,238.0 646,237 C655.3,236.0 664.7,233.5 674,233 C683.3,232.5 692.7,234.8 702,234 C711.3,233.2 720.7,229.5 730,228 C739.3,226.5 748.7,225.3 758,225 C767.3,224.7 776.7,226.8 786,226 C795.3,225.2 804.7,221.7 814,220 C823.3,218.3 832.7,216.5 842,216 C851.3,215.5 860.7,217.7 870,217 C879.3,216.3 888.7,213.3 898,212 C907.3,210.7 916.7,209.3 926,209 C935.3,208.7 944.7,210.5 954,210 C963.3,209.5 972.7,206.8 982,206 C991.3,205.2 1000.7,205.0 1010,205 C1019.3,205.0 1028.7,206.3 1038,206 C1047.3,205.7 1056.7,203.7 1066,203 C1075.3,202.3 1087.0,202.3 1094,202 C1101.0,201.7 1105.7,201.2 1108,201 L1108,246 L590,246 Z" fill="url(#rew_fill)"/>
+<path d="M590,233 C660,232 740,230 830,230 C920,230 1010,229 1108,229" fill="none" stroke="#8aa4e8" stroke-width="1.35" stroke-dasharray="4 3.5" opacity=".72"/>
+<path class="curve" d="M590,241 C594.7,240.7 608.7,239.7 618,239 C627.3,238.3 636.7,238.0 646,237 C655.3,236.0 664.7,233.5 674,233 C683.3,232.5 692.7,234.8 702,234 C711.3,233.2 720.7,229.5 730,228 C739.3,226.5 748.7,225.3 758,225 C767.3,224.7 776.7,226.8 786,226 C795.3,225.2 804.7,221.7 814,220 C823.3,218.3 832.7,216.5 842,216 C851.3,215.5 860.7,217.7 870,217 C879.3,216.3 888.7,213.3 898,212 C907.3,210.7 916.7,209.3 926,209 C935.3,208.7 944.7,210.5 954,210 C963.3,209.5 972.7,206.8 982,206 C991.3,205.2 1000.7,205.0 1010,205 C1019.3,205.0 1028.7,206.3 1038,206 C1047.3,205.7 1056.7,203.7 1066,203 C1075.3,202.3 1087.0,202.3 1094,202 C1101.0,201.7 1105.7,201.2 1108,201" fill="none" stroke="#64c4d4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="0">
+  <animate attributeName="stroke-dashoffset" values="1;0" dur="1.6s" begin="0.15s" fill="freeze" calcMode="spline" keySplines="0.2 0.7 0.3 1"/>
+</path>
+<path class="mot" d="M590,241 C594.7,240.7 608.7,239.7 618,239 C627.3,238.3 636.7,238.0 646,237 C655.3,236.0 664.7,233.5 674,233 C683.3,232.5 692.7,234.8 702,234 C711.3,233.2 720.7,229.5 730,228 C739.3,226.5 748.7,225.3 758,225 C767.3,224.7 776.7,226.8 786,226 C795.3,225.2 804.7,221.7 814,220 C823.3,218.3 832.7,216.5 842,216 C851.3,215.5 860.7,217.7 870,217 C879.3,216.3 888.7,213.3 898,212 C907.3,210.7 916.7,209.3 926,209 C935.3,208.7 944.7,210.5 954,210 C963.3,209.5 972.7,206.8 982,206 C991.3,205.2 1000.7,205.0 1010,205 C1019.3,205.0 1028.7,206.3 1038,206 C1047.3,205.7 1056.7,203.7 1066,203 C1075.3,202.3 1087.0,202.3 1094,202 C1101.0,201.7 1105.7,201.2 1108,201" fill="none" stroke="url(#cg_fwd)" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="42 620" stroke-dashoffset="42" opacity=".85" filter="url(#blur)">
+  <animate attributeName="stroke-dashoffset" values="42;-560;-560" keyTimes="0;.55;1" dur="5.2s" begin="1.8s" repeatCount="indefinite"/>
+</path>
+<circle cx="1108" cy="201" r="3.6" fill="#64c4d4"/>
+<circle class="mot" cx="1108" cy="201" r="3.6" fill="none" stroke="#64c4d4" stroke-width="1.5">
+  <animate attributeName="r" values="3.6;10.5" dur="2.2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".85;0" dur="2.2s" repeatCount="indefinite"/>
+</circle>
+</g>
+</svg>
