@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 148" width="390" height="148" role="img" aria-label="DATABASE KERNEL: OceanBase (oceanbase/oceanbase), 10.5k GitHub stars">
+<style>
+.cat{font:600 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#64c4d4;letter-spacing:1.7px}
+.nm{font:700 32px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e6edf3;letter-spacing:-1px}
+.slug{font:500 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#6e7681;letter-spacing:.4px}
+.st{font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#64c4d4;letter-spacing:.4px}
+.ar{font:400 18px ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#6e7681;opacity:.75}
+</style>
+<rect x="1" y="1" width="388" height="146" rx="18" fill="#0d1117" stroke="#30363d"/>
+<rect x="30" y="34" width="16" height="3" rx="1.5" fill="#64c4d4"/>
+<text class="cat" x="54" y="40">DATABASE KERNEL</text>
+<text class="ar" x="360" y="42" text-anchor="end">↗</text>
+<text class="nm" x="30" y="88">OceanBase</text>
+<rect x="275" y="65" width="85" height="28" rx="8" fill="#122c36"/>
+<text class="st" x="317.5" y="84" text-anchor="middle">★ 10.5k</text>
+<text class="slug" x="30" y="121">oceanbase/oceanbase</text>
+</svg>
